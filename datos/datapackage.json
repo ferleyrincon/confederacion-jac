@@ -1,0 +1,56 @@
+{
+  "name": "confederacion-comunal-datos",
+  "title": "Datos de la organización comunal (Confederación Nacional de Acción Comunal, propuesta)",
+  "description": "Cifras agregadas, sin datos personales. Licencia propuesta, por confirmar con la Confederación.",
+  "created": "2026-12-02",
+  "licenses": [
+    { "name": "CC-BY-4.0", "path": "https://creativecommons.org/licenses/by/4.0/", "title": "Creative Commons Atribución 4.0 (propuesta; aplica a la compilación y a los conteos propios)" }
+  ],
+  "sources": [
+    { "title": "Ministerio del Interior, noticia del 1 de diciembre de 2023", "path": "https://www.mininterior.gov.co/noticias/ministro-velasco-reafirma-interes-del-gobierno-en-desarrollar-proyectos-con-organizaciones-comunales-para-beneficio-de-sus-habitantes-y-sus-territorios/" },
+    { "title": "Ministerio del Interior, Banco de Proyectos Comunales Fase III", "path": "https://somosdemocracia.mininterior.gov.co/Home/Banco_Iniciativas" }
+  ],
+  "resources": [
+    {
+      "name": "cifras-organizacion-comunal",
+      "path": "cifras-organizacion-comunal.csv",
+      "format": "csv",
+      "encoding": "utf-8-sig",
+      "schema": {
+        "fields": [
+          { "name": "indicador", "type": "string" },
+          { "name": "valor", "type": "integer" },
+          { "name": "fecha_corte", "type": "date" },
+          { "name": "fuente", "type": "string" },
+          { "name": "url_fuente", "type": "string", "format": "uri" },
+          { "name": "fecha_consulta", "type": "date" },
+          { "name": "nota", "type": "string" }
+        ]
+      }
+    },
+    {
+      "name": "banco-proyectos-comunales-fase-iii",
+      "path": "banco-proyectos-comunales-fase-iii.csv",
+      "format": "csv",
+      "encoding": "utf-8-sig",
+      "schema": {
+        "fields": [
+          { "name": "fase", "type": "string" },
+          { "name": "linea_codigo", "type": "string", "constraints": { "enum": ["L01", "L02", "L03", "L04", "L05"] } },
+          { "name": "linea_nombre", "type": "string" },
+          { "name": "departamento_codigo_divipola", "type": "string", "description": "Código DANE de dos dígitos; vacío en filas nacionales" },
+          { "name": "departamento", "type": "string" },
+          { "name": "etapa", "type": "string", "constraints": { "enum": ["postulada", "habilitada", "viabilizada"] } },
+          { "name": "cantidad", "type": "integer", "description": "Número de iniciativas" },
+          { "name": "tope_por_iniciativa_cop", "type": "integer", "description": "Pesos colombianos" },
+          { "name": "fecha_corte", "type": "string" },
+          { "name": "fuente", "type": "string" },
+          { "name": "url_fuente", "type": "string", "format": "uri" },
+          { "name": "fecha_consulta", "type": "date" },
+          { "name": "metodo", "type": "string" },
+          { "name": "nota", "type": "string" }
+        ]
+      }
+    }
+  ]
+}

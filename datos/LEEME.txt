@@ -1,0 +1,27 @@
+DATOS DE LA CONFEDERACIÓN NACIONAL DE ACCIÓN COMUNAL (propuesta de sitio, no publicada)
+Consulta: 2 de diciembre de 2026
+
+Archivos (CSV, separados por comas, UTF-8 con BOM para que Excel en español los abra bien):
+
+1. cifras-organizacion-comunal.csv
+   Cifras de la organización comunal publicadas por el Ministerio del Interior (corte 1-dic-2023).
+   Columnas: indicador (texto), valor (número entero), fecha_corte (AAAA-MM-DD), fuente (texto), url_fuente,
+   fecha_consulta (AAAA-MM-DD), nota (texto).
+
+2. banco-proyectos-comunales-fase-iii.csv
+   Conteos de la Confederación sobre los documentos oficiales del Banco de Proyectos Comunales Fase III del Ministerio del
+   Interior (2025). Formato largo: una observación por fila y sin filas de total.
+   Columnas: fase (III), linea_codigo (L01 a L05), linea_nombre, departamento_codigo_divipola (dos dígitos; vacío en las
+   filas nacionales), departamento ("Nacional" o nombre del departamento), etapa (postulada | habilitada | viabilizada),
+   cantidad (número de iniciativas), tope_por_iniciativa_cop (pesos colombianos, entero), fecha_corte (AAAA-MM o
+   AAAA-MM-DD), fuente, url_fuente, fecha_consulta, metodo, nota.
+   Advertencias: viabilizada no quiere decir financiada ni ejecutada; cuenta iniciativas, no empresas comunales; el
+   Ministerio no publica estas cifras por sexo de quien preside el organismo.
+   Método y huellas SHA-256 de los PDF: docs/fuentes/banco-proyectos-fase-iii.md del repositorio.
+
+Licencia (propuesta, por confirmar con David, secretario general):
+- La compilación, la estructura, este diccionario y los conteos propios: Creative Commons Atribución 4.0 (CC BY 4.0).
+  Cite así: "Confederación Nacional de Acción Comunal, con datos del Ministerio del Interior".
+- Las cifras copiadas del Ministerio del Interior son información pública del Ministerio: cite siempre la fuente original.
+
+Los archivos no contienen datos personales: solo cifras agregadas.
