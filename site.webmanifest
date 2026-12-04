@@ -1,0 +1,13 @@
+{
+  "name": "Confederación Nacional de Acción Comunal",
+  "short_name": "Confederación Comunal",
+  "lang": "es-CO",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#FBF8EF",
+  "theme_color": "#15760B",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
